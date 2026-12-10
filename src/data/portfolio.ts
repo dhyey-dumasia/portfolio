@@ -115,7 +115,7 @@ export const PORTFOLIO_DATA = {
     cgpaDisplay: '9.52 / 10.0',
     location: 'Surat, Gujarat, India',
     email: 'dhyeyddumasia@gmail.com',
-    github: 'https://github.com/DHYEYDUMASIA24022006',
+    github: 'https://github.com/dhyey-dumasia',
     linkedin: 'https://www.linkedin.com/in/dhyey-dumasia-6b789931b/',
     status: 'Open for Internships',
     statusFull: 'Open for Software Engineering Internships',
@@ -321,7 +321,7 @@ export const PORTFOLIO_DATA = {
         'Reported processing time of approximately 15 milliseconds.',
         'Reported throughput of approximately 383 million log lines per second.',
       ],
-      githubUrl: 'https://github.com/DHYEYDUMASIA24022006/HYPE',
+      githubUrl: 'https://github.com/dhyey-dumasia/HYPE',
       disclaimer:
         'Metrics reflect resume-reported benchmarks on 10 million log entries; processing time and throughput may represent different measurement scopes.',
       illustrationType: 'hype',
@@ -365,7 +365,7 @@ export const PORTFOLIO_DATA = {
         'Automated discharge and billing.',
         'Persistent hospital state and patient history.',
       ],
-      githubUrl: 'https://github.com/DHYEYDUMASIA24022006/Hospital-Management-System',
+      githubUrl: 'https://github.com/dhyey-dumasia/Hospital-Management-System',
       liveDemoUrl: 'https://hospital-management-system-kohl-eight.vercel.app/',
       disclaimer:
         'Note: This is an interactive engineering simulation project, not a clinically validated healthcare system.',
@@ -409,7 +409,7 @@ export const PORTFOLIO_DATA = {
         'Over-the-air aggregation.',
         'Performance comparison with and without RIS assistance.',
       ],
-      githubUrl: 'https://github.com/DHYEYDUMASIA24022006/RIS-Assisted-Wireless-Federated-Learning',
+      githubUrl: 'https://github.com/dhyey-dumasia/RIS-Assisted-Wireless-Federated-Learning',
       disclaimer:
         'Note: Simulation study comparing wireless federated learning with and without RIS assistance.',
       illustrationType: 'ris',

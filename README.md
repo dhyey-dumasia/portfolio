@@ -64,3 +64,12 @@ All personal information, CGPA, skills, projects, education, certifications, ach
 - `src/data/portfolio.ts`
 
 To update your resume PDF, replace `public/dhyey-dumasia-resume.pdf`.
+
+---
+
+## Author
+
+**Dhyey Dumasia**
+- GitHub: [@dhyey-dumasia](https://github.com/dhyey-dumasia)
+- Portfolio: [dhyeydumasia.netlify.app](https://dhyeydumasia.netlify.app/)
+- LinkedIn: [Dhyey Dumasia](https://www.linkedin.com/in/dhyey-dumasia-6b789931b/)

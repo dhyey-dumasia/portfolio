@@ -2,13 +2,6 @@
   command = "npm run build"
   publish = "dist"
 
-[[headers]]
-  for = "/Dhyey_Dumasia_Resume.pdf"
-  [headers.values]
-    Cache-Control = "no-cache, no-store, must-revalidate"
-    Pragma = "no-cache"
-    Expires = "0"
-
 [[redirects]]
   from = "/*"
   to = "/index.html"

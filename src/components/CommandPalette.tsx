@@ -153,13 +153,13 @@ export function CommandPalette({ open, onClose }: CommandPaletteProps) {
       {
         id: 'resume-pdf',
         title: 'View Resume (PDF)',
-        subtitle: PORTFOLIO_DATA.personal.resumeFilename,
+        subtitle: 'Open resume on Google Drive',
         category: 'Resume',
         keywords: 'resume cv pdf download view',
         icon: FileText,
         action: () => {
           onClose();
-          window.open(PORTFOLIO_DATA.personal.resumePath, '_blank', 'noopener,noreferrer');
+          window.open(PORTFOLIO_DATA.personal.resumeViewUrl, '_blank', 'noopener,noreferrer');
         },
       }
     );

@@ -120,8 +120,10 @@ export const PORTFOLIO_DATA = {
     status: 'Open for Internships',
     statusFull: 'Open for Software Engineering Internships',
     internshipAvailability: 'May 2027 onwards',
-    resumePath: '/Dhyey_Dumasia_Resume.pdf',
-    resumeFilename: 'Dhyey_Dumasia_Resume.pdf',
+    resumeViewUrl:
+      'https://drive.google.com/file/d/1-AqqTiHFRwvfj-5c4h0VYcTIs-Fm6nTL/view?usp=sharing',
+    resumeDownloadUrl:
+      'https://drive.google.com/uc?export=download&id=1-AqqTiHFRwvfj-5c4h0VYcTIs-Fm6nTL',
   },
 
   navLinks: [

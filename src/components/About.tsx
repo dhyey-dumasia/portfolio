@@ -77,8 +77,8 @@ function getCommandOutput(rawCmd: string): string | 'CLEAR' {
       ].join('\n');
 
     case 'resume':
-      window.open(PORTFOLIO_DATA.personal.resumePath, '_blank', 'noopener,noreferrer');
-      return `Opening ${PORTFOLIO_DATA.personal.resumeFilename} in a new tab...`;
+      window.open(PORTFOLIO_DATA.personal.resumeViewUrl, '_blank', 'noopener,noreferrer');
+      return 'Opening resume in a new tab...';
 
     case 'clear':
       return 'CLEAR';

@@ -11,7 +11,7 @@ A production-ready, static personal developer portfolio for **Dhyey Dumasia** (B
 - **Technical Arsenal**: Category-filtered skill cards across languages, web development, databases, DevOps, core CS, and specialized GPU/AI technologies.
 - **Featured Engineering Projects**: Custom animated SVG technical illustrations for HYPE (GPU Log Analyzer), Hospital Management & Emergency Bed Allocation System, and RIS-Assisted Wireless Federated Learning, complete with detailed architecture modals.
 - **Command Palette (`Ctrl+K` / `Cmd+K`)**: Instant keyboard-navigable search across sections, projects, skills, education, certifications, contact links, and resume.
-- **Static & Netlify-Ready**: Zero backend dependencies, includes `netlify.toml` and `public/Dhyey_Dumasia_Resume.pdf`.
+- **Static & Netlify-Ready**: Zero backend dependencies, includes `netlify.toml` and Google Drive resume integration.
 
 ## Tech Stack
 
@@ -63,7 +63,7 @@ All personal information, CGPA, skills, projects, education, certifications, ach
 
 - `src/data/portfolio.ts`
 
-To update your resume PDF, replace `public/Dhyey_Dumasia_Resume.pdf`.
+To update your resume links, update `resumeViewUrl` and `resumeDownloadUrl` in `src/data/portfolio.ts`.
 
 ---
 

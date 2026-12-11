@@ -134,7 +134,7 @@ export function Hero() {
             </button>
 
             <a
-              href={PORTFOLIO_DATA.personal.resumePath}
+              href={PORTFOLIO_DATA.personal.resumeViewUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-[#111622] px-5 py-2.5 text-sm font-medium text-slate-100 transition-colors hover:border-[var(--accent)]/50 hover:text-[var(--accent)]"

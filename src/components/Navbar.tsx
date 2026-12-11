@@ -115,7 +115,7 @@ export function Navbar({ onOpenCommandPalette }: NavbarProps) {
             );
           })}
           <a
-            href={PORTFOLIO_DATA.personal.resumePath}
+            href={PORTFOLIO_DATA.personal.resumeViewUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="ml-0.5 flex items-center gap-1 rounded-lg border border-white/10 bg-white/[0.03] px-2.5 py-1.5 text-xs font-medium text-slate-200 transition-colors hover:border-[var(--accent)]/40 hover:text-[var(--accent)]"
@@ -212,7 +212,7 @@ export function Navbar({ onOpenCommandPalette }: NavbarProps) {
                 );
               })}
               <a
-                href={PORTFOLIO_DATA.personal.resumePath}
+                href={PORTFOLIO_DATA.personal.resumeViewUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setMobileOpen(false)}

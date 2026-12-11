@@ -219,12 +219,13 @@ export function Contact() {
               Looking for a copy of my resume?
             </div>
             <div className="text-xs text-slate-400">
-              Download the latest PDF version directly ({PORTFOLIO_DATA.personal.resumeFilename}).
+              Download the latest PDF version directly from Google Drive.
             </div>
           </div>
           <a
-            href={PORTFOLIO_DATA.personal.resumePath}
-            download={PORTFOLIO_DATA.personal.resumeFilename}
+            href={PORTFOLIO_DATA.personal.resumeDownloadUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-xl border border-[var(--accent)]/40 bg-[var(--accent)]/12 px-4 py-2 text-xs font-semibold text-[var(--accent)] transition-colors hover:bg-[var(--accent)]/20"
           >
             <Download className="h-4 w-4" />

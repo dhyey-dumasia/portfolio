@@ -120,7 +120,7 @@ export const PORTFOLIO_DATA = {
     status: 'Open for Internships',
     statusFull: 'Open for Software Engineering Internships',
     internshipAvailability: 'May 2027 onwards',
-    resumePath: '/dhyey-dumasia-resume.pdf',
+    resumePath: '/Dhyey_Dumasia_Resume.pdf',
     resumeFilename: 'Dhyey_Dumasia_Resume.pdf',
   },
 

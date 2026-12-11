@@ -116,7 +116,7 @@ export function Contact() {
                   GitHub
                 </div>
                 <div className="break-all text-sm font-semibold text-white">
-                  DHYEYDUMASIA24022006
+                  dhyey-dumasia
                 </div>
               </div>
             </div>
